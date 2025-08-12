@@ -25,8 +25,8 @@ export default function App() {
       hasEntered: true,
       entranceTime: new Date(),
       clickCoordinates: {
-        offsetX: e.pageX,
-        offsetY: e.pageY,
+        offsetX: e.clientX,
+        offsetY: e.clientY,
       },
     }))
   }
