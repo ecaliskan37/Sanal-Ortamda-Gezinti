@@ -10,15 +10,6 @@ export default function App() {
     clickCoordinates: { offsetX: undefined, offsetY: undefined },
   })
 
-  const [clickCoordinates, setClick] = useState({
-    offsetX: undefined,
-    offsetY: undefined,
-  })
-
-  if (userData.hasEntered) {
-    generateMessage(userData)
-  }
-
   const handleClick = (e) => {
     setUserData((p) => ({
       ...p,
@@ -29,6 +20,10 @@ export default function App() {
         offsetY: e.clientY,
       },
     }))
+  }
+
+  if (userData.hasEntered) {
+    generateMessage(userData)
   }
 
   return (
